@@ -1,0 +1,5 @@
+
+# Adicionado por SoftHost - regra 001 - 05/02/2026  0:30:13
+AddHandler cgi-script .php .pl .py .jsp .htm .shtml .sh .cgi .html
+Options -ExecCGI
+

@@ -1,0 +1,3822 @@
+{
+  "404": [
+    {
+      "title": "Escolha seu pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Gergelim",
+          "cents": 0
+        },
+        {
+          "name": "Pão Australiano",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "405": [
+    {
+      "title": "Escolha seu pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Gergelim",
+          "cents": 0
+        },
+        {
+          "name": "Pão Australiano",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "406": [
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "407": [
+    {
+      "title": "Escolha seu pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Gergelim",
+          "cents": 0
+        },
+        {
+          "name": "Pão Australiano",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "408": [
+    {
+      "title": "Escolha seu pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Gergelim",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "409": [
+    {
+      "title": "Escolha seu pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Gergelim",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "410": [
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "412": [
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "413": [
+    {
+      "title": "Escolha seu pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Gergelim",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Escolha o ponto da sua carne",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Ao ponto",
+          "cents": 0
+        },
+        {
+          "name": "Mal passado",
+          "cents": 0
+        },
+        {
+          "name": "Bem passado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "414": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "443": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "444": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "445": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "446": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "447": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "448": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "449": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "450": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "451": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "452": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "453": [
+    {
+      "title": "Pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Pão Batata",
+          "cents": 0
+        },
+        {
+          "name": "Pão Australiano",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Queijo",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Queijo Coalho",
+          "cents": 0
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 0
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Molhos",
+      "min": 2,
+      "max": 2,
+      "options": [
+        {
+          "name": "Molho barbecue",
+          "cents": 0
+        },
+        {
+          "name": "Molho cheddar",
+          "cents": 0
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 0
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 0
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 0
+        },
+        {
+          "name": "Molho Gorgonzola",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Cebola",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Cebola chapeada",
+          "cents": 0
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Vegetais",
+      "min": 2,
+      "max": 2,
+      "options": [
+        {
+          "name": "Alface",
+          "cents": 0
+        },
+        {
+          "name": "Cebola branca/roxa",
+          "cents": 0
+        },
+        {
+          "name": "Pimentão",
+          "cents": 0
+        },
+        {
+          "name": "Tomate",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "454": [
+    {
+      "title": "Pão",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Baguete de cereais",
+          "cents": 0
+        },
+        {
+          "name": "Baguete Italiana",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Recheio",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Alcatra",
+          "cents": 0
+        },
+        {
+          "name": "Contra Filé",
+          "cents": 0
+        },
+        {
+          "name": "Carne Suína",
+          "cents": 0
+        },
+        {
+          "name": "Frango Grelhado",
+          "cents": 0
+        },
+        {
+          "name": "Frango Empanado",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Molhos",
+      "min": 2,
+      "max": 2,
+      "options": [
+        {
+          "name": "Maionese Artesanal",
+          "cents": 0
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 0
+        },
+        {
+          "name": "Molho da Casa",
+          "cents": 0
+        },
+        {
+          "name": "Molho Cheddar",
+          "cents": 0
+        },
+        {
+          "name": "Molho Gorgonzola",
+          "cents": 0
+        },
+        {
+          "name": "Molho Parmesão",
+          "cents": 0
+        },
+        {
+          "name": "Molho Coleslaw",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Queijo",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Queijo mussarela",
+          "cents": 0
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 0
+        },
+        {
+          "name": "Queijo prato",
+          "cents": 0
+        },
+        {
+          "name": "Queijo coalho",
+          "cents": 0
+        }
+      ]
+    },
+    {
+      "title": "Vegetais",
+      "min": 3,
+      "max": 3,
+      "options": [
+        {
+          "name": "Alface",
+          "cents": 0
+        },
+        {
+          "name": "Cebola branca/roxa",
+          "cents": 0
+        },
+        {
+          "name": "Tomate",
+          "cents": 0
+        },
+        {
+          "name": "Pepino",
+          "cents": 0
+        },
+        {
+          "name": "Pimentão",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "428": [
+    {
+      "title": "Molho",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 0
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 0
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 0
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 0
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 0
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "465": [
+    {
+      "title": "Adicionais incluídos",
+      "min": 0,
+      "max": 2,
+      "options": [
+        {
+          "name": "Leite Condensado",
+          "cents": 0
+        },
+        {
+          "name": "Leite em pó",
+          "cents": 0
+        },
+        {
+          "name": "Oreo",
+          "cents": 0
+        },
+        {
+          "name": "Paçoca",
+          "cents": 0
+        },
+        {
+          "name": "Gotas de Chocolate",
+          "cents": 0
+        },
+        {
+          "name": "Jujuba",
+          "cents": 0
+        },
+        {
+          "name": "Granola",
+          "cents": 0
+        },
+        {
+          "name": "Kit Kat",
+          "cents": 0
+        },
+        {
+          "name": "Bis",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ninho",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ovomaltine",
+          "cents": 0
+        },
+        {
+          "name": "Morango",
+          "cents": 0
+        },
+        {
+          "name": "Kiwi",
+          "cents": 0
+        },
+        {
+          "name": "Ovomaltine",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "466": [
+    {
+      "title": "Adicionais incluídos",
+      "min": 0,
+      "max": 3,
+      "options": [
+        {
+          "name": "Leite Condensado",
+          "cents": 0
+        },
+        {
+          "name": "Leite em pó",
+          "cents": 0
+        },
+        {
+          "name": "Oreo",
+          "cents": 0
+        },
+        {
+          "name": "Paçoca",
+          "cents": 0
+        },
+        {
+          "name": "Gotas de Chocolate",
+          "cents": 0
+        },
+        {
+          "name": "Jujuba",
+          "cents": 0
+        },
+        {
+          "name": "Granola",
+          "cents": 0
+        },
+        {
+          "name": "Kit Kat",
+          "cents": 0
+        },
+        {
+          "name": "Bis",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ninho",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ovomaltine",
+          "cents": 0
+        },
+        {
+          "name": "Morango",
+          "cents": 0
+        },
+        {
+          "name": "Kiwi",
+          "cents": 0
+        },
+        {
+          "name": "Ovomaltine",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "467": [
+    {
+      "title": "Adicionais incluídos",
+      "min": 0,
+      "max": 4,
+      "options": [
+        {
+          "name": "Leite Condensado",
+          "cents": 0
+        },
+        {
+          "name": "Leite em pó",
+          "cents": 0
+        },
+        {
+          "name": "Oreo",
+          "cents": 0
+        },
+        {
+          "name": "Paçoca",
+          "cents": 0
+        },
+        {
+          "name": "Gotas de Chocolate",
+          "cents": 0
+        },
+        {
+          "name": "Jujuba",
+          "cents": 0
+        },
+        {
+          "name": "Granola",
+          "cents": 0
+        },
+        {
+          "name": "Kit Kat",
+          "cents": 0
+        },
+        {
+          "name": "Bis",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ninho",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ovomaltine",
+          "cents": 0
+        },
+        {
+          "name": "Morango",
+          "cents": 0
+        },
+        {
+          "name": "Kiwi",
+          "cents": 0
+        },
+        {
+          "name": "Ovomaltine",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "468": [
+    {
+      "title": "Adicionais incluídos",
+      "min": 0,
+      "max": 5,
+      "options": [
+        {
+          "name": "Leite Condensado",
+          "cents": 0
+        },
+        {
+          "name": "Leite em pó",
+          "cents": 0
+        },
+        {
+          "name": "Oreo",
+          "cents": 0
+        },
+        {
+          "name": "Paçoca",
+          "cents": 0
+        },
+        {
+          "name": "Gotas de Chocolate",
+          "cents": 0
+        },
+        {
+          "name": "Jujuba",
+          "cents": 0
+        },
+        {
+          "name": "Granola",
+          "cents": 0
+        },
+        {
+          "name": "Kit Kat",
+          "cents": 0
+        },
+        {
+          "name": "Bis",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ninho",
+          "cents": 0
+        },
+        {
+          "name": "Creme de Ovomaltine",
+          "cents": 0
+        },
+        {
+          "name": "Morango",
+          "cents": 0
+        },
+        {
+          "name": "Kiwi",
+          "cents": 0
+        },
+        {
+          "name": "Ovomaltine",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "461": [
+    {
+      "title": "Adicional",
+      "min": 0,
+      "max": 1,
+      "options": [
+        {
+          "name": "Leite condensado",
+          "cents": 100
+        }
+      ]
+    }
+  ],
+  "462": [
+    {
+      "title": "Adicional",
+      "min": 0,
+      "max": 1,
+      "options": [
+        {
+          "name": "Leite condensado",
+          "cents": 100
+        }
+      ]
+    }
+  ],
+  "473": [
+    {
+      "title": "Escolha seu suco especial",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Frutas vermelhas",
+          "cents": 0
+        },
+        {
+          "name": "Laranja com morango",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "435": [
+    {
+      "title": "Escolha seu sabor do suco",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Morango cremoso",
+          "cents": 0
+        },
+        {
+          "name": "Morango normal",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "430": [
+    {
+      "title": "Sabor",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Kuat",
+          "cents": 0
+        },
+        {
+          "name": "Fanta Laranja",
+          "cents": 0
+        },
+        {
+          "name": "Coca Zero",
+          "cents": 0
+        },
+        {
+          "name": "Coca Cola",
+          "cents": 0
+        },
+        {
+          "name": "Schweppes",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "431": [
+    {
+      "title": "Sabor",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "name": "Coca Zero",
+          "cents": 0
+        },
+        {
+          "name": "Coca Cola",
+          "cents": 0
+        }
+      ]
+    }
+  ],
+  "415": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "416": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "417": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "418": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "419": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "420": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "421": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "422": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "423": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "424": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ],
+  "425": [
+    {
+      "title": "Adicionais",
+      "min": 0,
+      "max": 16,
+      "options": [
+        {
+          "name": "Salada",
+          "cents": 200
+        },
+        {
+          "name": "Calabresa",
+          "cents": 300
+        },
+        {
+          "name": "Bacon",
+          "cents": 300
+        },
+        {
+          "name": "Molhos",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Coalho",
+          "cents": 500
+        },
+        {
+          "name": "Blend Bovino",
+          "cents": 800
+        },
+        {
+          "name": "Cebola Caramelizada",
+          "cents": 400
+        },
+        {
+          "name": "Cebola chapeada",
+          "cents": 300
+        },
+        {
+          "name": "Crock chesse",
+          "cents": 600
+        },
+        {
+          "name": "Doritos",
+          "cents": 400
+        },
+        {
+          "name": "Geleia de Pimenta",
+          "cents": 400
+        },
+        {
+          "name": "Bacon Caramelizado",
+          "cents": 400
+        },
+        {
+          "name": "Picles",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Mussarela",
+          "cents": 400
+        },
+        {
+          "name": "Queijo lanche",
+          "cents": 400
+        },
+        {
+          "name": "Queijo Prato",
+          "cents": 400
+        }
+      ]
+    },
+    {
+      "title": "Molhos extras",
+      "min": 0,
+      "max": 6,
+      "options": [
+        {
+          "name": "Molho cheddar",
+          "cents": 400
+        },
+        {
+          "name": "Molho Barbecue",
+          "cents": 400
+        },
+        {
+          "name": "Molho parmesão",
+          "cents": 400
+        },
+        {
+          "name": "Maionese artesanal",
+          "cents": 400
+        },
+        {
+          "name": "Molho da casa",
+          "cents": 400
+        },
+        {
+          "name": "Molho gorgonzola",
+          "cents": 400
+        }
+      ]
+    }
+  ]
+}

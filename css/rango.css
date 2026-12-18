@@ -1,0 +1,55 @@
+:root {
+    color-scheme: light;
+    --rango-bg: #fbf5ec;
+    --rango-surface: #fffdfa;
+    --rango-ink: #261913;
+    --rango-muted: #654f42;
+    --rango-border: #e7d9cb;
+    --rango-accent: #a93614;
+    --rango-accent-hover: #86280e;
+    --rango-espresso: #2a1b15;
+    --rango-radius: 1.125rem;
+    --rango-shadow: 0 12px 36px #40261412;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--rango-bg);
+    color: var(--rango-ink);
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--rango-bg); color: var(--rango-ink); }
+a { color: var(--rango-accent-hover); }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid #c14922; outline-offset: 3px; }
+img { max-width: 100%; }
+.wrap { width: min(1200px, 100% - clamp(1.5rem, 5vw, 5rem)); margin-inline: auto; }
+.loja { color: #fff9ef; background: var(--rango-espresso); border-bottom: 2px solid #eb8b55; }
+.loja a { color: inherit; }
+.loja-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 1rem 0; }
+.marca { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+.loja h1 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.65rem); letter-spacing: -.035em; }
+.loja p { margin: .2rem 0 0; color: #f0dbc7; }
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .55rem;
+    min-height: 44px;
+    padding: .6rem 1rem;
+    border: 1px solid transparent;
+    border-radius: .75rem;
+    background: var(--rango-accent);
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.22;
+    text-align: center;
+    text-decoration: none;
+}
+.button:hover { background: var(--rango-accent-hover); color: #fff; }
+.button:disabled { opacity: .7; }
+.button-secondary { background: var(--rango-surface); border-color: var(--rango-border); color: var(--rango-ink); }
+.button-secondary:hover { background: #f6e7d9; color: var(--rango-ink); }
+.notice { margin: 1rem 0; padding: .85rem 1rem; border: 1px solid #eeccb5; border-radius: .75rem; background: #fff0e4; color: #65341f; }
+.rango-footer { padding: 1.25rem 0; text-align: center; font-size: .875rem; color: var(--rango-muted); line-height: 1.7; }
+.rango-footer a { color: var(--rango-accent-hover); }

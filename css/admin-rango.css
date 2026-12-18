@@ -1,0 +1,135 @@
+.rango-admin {
+    --admin-bg: #fbf5ec;
+    --admin-surface: #fffdfa;
+    --admin-ink: #261913;
+    --admin-muted: #654f42;
+    --admin-border: #e7d9cb;
+    --admin-accent: #a93614;
+    --admin-accent-hover: #86280e;
+    --admin-dark: #2b1c16;
+    --admin-radius: 1rem;
+    --admin-shadow: 0 12px 32px #41281010;
+    background: var(--admin-bg);
+    color: var(--admin-ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.rango-admin a { color: var(--admin-accent-hover); }
+.rango-admin :focus-visible { outline: 2px solid #a93614; outline-offset: 3px; }
+.admin-shell { width: min(1200px, 100% - 2rem); margin-inline: auto; }
+.admin-top { background: var(--admin-dark); border-bottom: 2px solid #e98b5c; color: #fff8ef; }
+.admin-top-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .7rem 1rem;
+    padding-block: .8rem .55rem;
+}
+.admin-top a { color: inherit; text-decoration: none; }
+.admin-top a:focus-visible { outline-color: #ffbf91; }
+.admin-brand { display: flex; align-items: center; gap: .65rem; font-weight: 750; line-height: 1.15; }
+.admin-brand img, .admin-login-brand img { border-radius: 50%; border: 1px solid #cb8459; object-fit: cover; }
+.admin-brand small { display: block; color: #f1d6bf; font-size: .75rem; font-weight: 550; margin-top: .2rem; }
+.admin-account, .admin-nav { display: flex; align-items: center; gap: .35rem; flex-wrap: wrap; }
+.admin-account { justify-content: end; }
+.admin-nav { grid-column: 1 / -1; padding-top: .45rem; border-top: 1px solid #ffffff26; }
+.admin-account a, .admin-nav a {
+    min-height: 40px;
+    align-content: center;
+    padding: .35rem .7rem;
+    border-radius: .6rem;
+    font-size: .9rem;
+    font-weight: 650;
+}
+.admin-top a:hover { background: #493027; color: #fff; }
+.admin-nav [aria-current] { background: #f9e0d0; color: #712610; }
+.admin-main { padding-block: clamp(1.25rem, 4vw, 2.5rem) 3rem; }
+.admin-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.rango-admin h1 { margin: 0; color: var(--admin-ink); font-size: clamp(1.5rem, 4vw, 2.4rem); font-weight: 780; letter-spacing: -.04em; }
+.admin-heading p { margin: .3rem 0 0; color: var(--admin-muted); }
+.admin-surface, .admin-metrics > div {
+    background: var(--admin-surface);
+    border: 1px solid var(--admin-border);
+    border-radius: var(--admin-radius);
+    box-shadow: var(--admin-shadow);
+}
+.admin-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.4rem, 1.6vw, 1rem); margin: 0 0 1.25rem; }
+.admin-metrics > div { padding: clamp(.55rem, 2vw, 1rem); }
+.admin-metrics dt { color: var(--admin-muted); font-size: .85rem; font-weight: 650; }
+.admin-metrics dd { margin: .12rem 0 0; font-size: clamp(1.25rem, 3vw, 1.75rem); font-weight: 760; }
+.admin-filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.15fr) minmax(0, 1fr) auto; align-items: end; gap: .8rem; padding: 1rem; }
+.admin-filters label, .admin-form .form-label, .admin-login label { display: block; font-weight: 680; font-size: .92rem; }
+.admin-filters :is(input, select) { margin-top: .3rem; }
+.rango-admin :is(.form-control, .form-select) { min-height: 44px; border-color: #d5c3b3; background-color: #fff; color: var(--admin-ink); }
+.rango-admin .form-control:focus, .rango-admin .form-select:focus { border-color: var(--admin-accent); box-shadow: 0 0 0 .2rem #a9361429; }
+.rango-admin .btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; font-weight: 680; border-radius: .65rem; }
+.rango-admin .btn-sm { min-height: 37px; }
+.rango-admin :is(.btn-primary, .admin-form button[type=submit]) {
+    --bs-btn-bg: var(--admin-accent);
+    --bs-btn-border-color: var(--admin-accent);
+    --bs-btn-hover-bg: var(--admin-accent-hover);
+    --bs-btn-hover-border-color: var(--admin-accent-hover);
+    --bs-btn-active-bg: var(--admin-accent-hover);
+    --bs-btn-active-border-color: var(--admin-accent-hover);
+    color: white;
+}
+.rango-admin .btn-outline-secondary { color: var(--admin-accent-hover); border-color: #ccb19d; }
+.rango-admin .btn-outline-secondary:hover { color: var(--admin-accent-hover); background: #fae9dc; border-color: #b28669; }
+.rango-admin a.btn-secondary { color: white; }
+.admin-filter-actions { display: flex; gap: .4rem; flex-wrap: wrap; }
+.admin-result, .admin-empty { color: var(--admin-muted); margin: 0; padding: .1rem 1rem .8rem; }
+.admin-empty { padding-block: 1rem 2rem; }
+.admin-products { margin: 0; padding: 0; list-style: none; }
+.admin-product {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) minmax(5.5rem, auto) minmax(4.8rem, auto) auto;
+    align-items: center;
+    gap: .75rem;
+    padding: .8rem 1rem;
+    border-top: 1px solid var(--admin-border);
+}
+.admin-product img { border-radius: .55rem; object-fit: cover; }
+.rango-admin .admin-placeholder { opacity: .5; }
+.admin-product-name { display: grid; gap: .15rem; overflow-wrap: anywhere; }
+.admin-product-name :is(span, small) { color: var(--admin-muted); font-size: .84rem; }
+.admin-price { white-space: nowrap; }
+.admin-state { justify-self: start; border-radius: 99px; background: #eee8e3; color: #574639; padding: .22rem .55rem; font-size: .78rem; font-weight: 700; }
+.admin-state.is-active { background: #e1f1e7; color: #255d3a; }
+.admin-form { max-width: 850px; }
+.admin-form .admin-surface, .admin-login-panel { padding: clamp(1rem, 3vw, 2rem); }
+.admin-form .form-text, .admin-form .text-muted { color: var(--admin-muted) !important; }
+.admin-form :is(input, select, textarea) { margin-bottom: .4rem; }
+.admin-form img[data-photo-preview] { display: block; width: 105px; height: 105px; object-fit: cover; border-radius: .75rem; margin-bottom: .7rem; }
+.admin-form [data-editor-opcoes] { background: #faf2e9; border-color: var(--admin-border) !important; }
+.admin-form [data-editor-opcoes] fieldset { background: var(--admin-surface); border-color: var(--admin-border) !important; }
+.admin-form [data-editor-opcoes] h2 { font-size: 1.2rem; font-weight: 750; margin-bottom: .5rem; }
+.admin-form [data-opcao] { padding-bottom: .65rem; border-bottom: 1px solid var(--admin-border); }
+.admin-login { max-width: 440px; padding-block: 2rem; display: grid; align-content: center; gap: 1.25rem; min-height: 100vh; }
+.admin-login-brand { display: grid; justify-items: center; gap: .5rem; font-size: 1.2rem; }
+.admin-login form { display: grid; gap: .6rem; margin-block: 1rem; }
+.admin-login form label:not(:first-child), .admin-login form button { margin-top: .45rem; }
+.admin-login h1 { font-size: 1.7rem; }
+@media (max-width: 740px) {
+    .admin-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .admin-filters > :first-child, .admin-filter-actions { grid-column: 1 / -1; }
+    .admin-product { grid-template-columns: auto minmax(0, 1fr) auto; gap: .4rem .55rem; padding-inline: .7rem; }
+    .admin-product img { width: 46px; height: 46px; grid-row: span 2; align-self: start; }
+    .admin-product-name { grid-column: span 2; }
+    .admin-product .btn { grid-row: 3; grid-column: 2 / -1; }
+}
+@media (max-width: 390px) {
+    .admin-account a, .admin-nav a { padding-inline: .45rem; font-size: .82rem; }
+    .admin-nav { gap: .1rem; justify-content: space-between; }
+    .admin-nav a { padding-inline: .27rem; font-size: .8rem; }
+    .admin-brand img { width: 34px; height: 34px; }
+    .admin-top-inner { column-gap: .3rem; }
+}
+@media print {
+    .admin-top { display: none !important; }
+}
+
+.admin-category-list h2 { font-size: 1.2rem; font-weight: 750; }
+.admin-category-list ul { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: .8rem 0 0; list-style: none; }
+.admin-category-list li { border: 1px solid var(--admin-border); background: var(--admin-bg); padding: .4rem .65rem; border-radius: .65rem; }
+.admin-order-filter { display: flex; flex-wrap: wrap; gap: .3rem; }
+.admin-order-table { overflow-x: auto; }
+.admin-order-table table { min-width: 680px; }

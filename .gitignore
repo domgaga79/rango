@@ -1,0 +1,10 @@
+.env
+.env.*
+*.log
+error_log
+*.sql
+!/database/schema.sql
+uploads/
+storage/
+backups/
+vendor/
