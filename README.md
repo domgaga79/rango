@@ -1,0 +1,25 @@
+# Rango
+
+Sistema web de cardápio digital e gestão de pedidos da Bacuri Digital.
+
+**Site:** [rango.bacuridigital.com](https://rango.bacuridigital.com) · [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
+
+## Estrutura identificada
+
+O esquema SQL selecionado contempla categorias, produtos, formas de pagamento, pedidos, status, numeração e administração.
+
+## Tecnologias
+
+PHP, MySQL/MariaDB, HTML, CSS e JavaScript.
+
+## Ambiente de teste
+
+1. Revise `database/schema.sql` e importe a estrutura em banco vazio de teste.
+2. Configure localmente as variáveis de ambiente utilizadas por `config/Database.php`.
+3. Valide o fluxo de autenticação, cardápio e pedidos antes de qualquer implantação.
+
+## Escopo
+
+Importação parcial. Credenciais reais, dados de produção, dados iniciais e recursos adicionais não estão incluídos. A instalação completa ainda não foi validada.
+
+Veja também [MIGRACAO.md](MIGRACAO.md).
