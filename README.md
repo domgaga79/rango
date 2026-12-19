@@ -15,6 +15,30 @@ O esquema SQL selecionado contempla categorias, produtos, formas de pagamento, p
 
 PHP, MySQL/MariaDB, HTML, CSS e JavaScript.
 
+## Telas do sistema
+
+Capturas reais das interfaces executadas em homologação, com produtos de exemplo e pedidos de clientes fictícios. A galeria não comprova a implantação completa em produção.
+
+### Cardápio digital
+
+![Cardápio digital](docs/screenshots/cardapio.jpg)
+
+### Personalização de produtos e adicionais
+
+![Personalização de produtos e adicionais](docs/screenshots/personalizacao.jpg)
+
+### Carrinho e resumo do pedido
+
+![Carrinho e resumo do pedido](docs/screenshots/carrinho.jpg)
+
+### Administração de produtos
+
+![Administração de produtos](docs/screenshots/produtos.jpg)
+
+### Pedidos em tempo real
+
+![Pedidos em tempo real](docs/screenshots/pedidos.jpg)
+
 ## Ambiente de teste
 
 1. Revise `database/schema.sql` e importe a estrutura em banco vazio de teste.
