@@ -1,5 +1,8 @@
 # Rango
 
+[![PHP - sintaxe](https://github.com/domgaga79/rango/actions/workflows/php-lint.yml/badge.svg)](https://github.com/domgaga79/rango/actions/workflows/php-lint.yml)
+
+
 Sistema web de cardápio digital e gestão de pedidos da Bacuri Digital.
 
 **Site:** [rango.bacuridigital.com](https://rango.bacuridigital.com) · [Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas)
@@ -23,3 +26,7 @@ PHP, MySQL/MariaDB, HTML, CSS e JavaScript.
 Importação parcial. Credenciais reais, dados de produção, dados iniciais e recursos adicionais não estão incluídos. A instalação completa ainda não foi validada.
 
 Veja também [MIGRACAO.md](MIGRACAO.md).
+
+## Validação automatizada
+
+O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
