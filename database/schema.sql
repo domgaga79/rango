@@ -35,6 +35,7 @@ CREATE TABLE `produtos` (
   `price` double NOT NULL,
   `description` text NOT NULL,
   `images` text NOT NULL,
+  `option_groups` text DEFAULT NULL,
   `status` tinyint(1) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 

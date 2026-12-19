@@ -1,0 +1,52 @@
+name: Galeria - homologação
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  gallery:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[galeria-rango]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ROOT_PASSWORD: test-root
+          MARIADB_DATABASE: rango_gallery
+          MARIADB_USER: rango_gallery
+          MARIADB_PASSWORD: rango_gallery
+        ports:
+          - 3306:3306
+        options: --health-cmd="healthcheck.sh --connect --innodb_initialized" --health-interval=5s --health-timeout=3s --health-retries=15
+    env:
+      RANGO_DB_HOST: 127.0.0.1
+      RANGO_DB_NAME: rango_gallery
+      RANGO_DB_USER: rango_gallery
+      RANGO_DB_PASSWORD: rango_gallery
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mysqli, mbstring
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y mariadb-client
+          MYSQL_PWD="$RANGO_DB_PASSWORD" mariadb -h "$RANGO_DB_HOST" -u "$RANGO_DB_USER" "$RANGO_DB_NAME" < database/schema.sql
+          php tests/gallery-seed.php
+      - run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - run: |
+          php -S 127.0.0.1:8931 > /tmp/rango-server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8931/index.php >/dev/null && break; sleep 1; done
+          python3 tests/capture_gallery.py || { tail -60 /tmp/rango-server.log; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: galeria-rango
+          path: gallery-output/*.jpg
+          if-no-files-found: error
