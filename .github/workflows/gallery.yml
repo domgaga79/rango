@@ -32,9 +32,7 @@ jobs:
           php-version: '8.4'
           extensions: mysqli, mbstring
       - run: |
-          sudo apt-get update
-          sudo apt-get install -y mariadb-client
-          MYSQL_PWD="$RANGO_DB_PASSWORD" mariadb -h "$RANGO_DB_HOST" -u "$RANGO_DB_USER" "$RANGO_DB_NAME" < database/schema.sql
+          php -r 'require "config/Database.php"; $db=(new Database())->getConexao(); $db->multi_query(file_get_contents("database/schema.sql")); do { if ($r=$db->store_result()) $r->free(); } while ($db->more_results() && $db->next_result());'
           php tests/gallery-seed.php
       - run: |
           python3 -m pip install playwright
