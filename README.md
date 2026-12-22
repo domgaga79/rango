@@ -54,3 +54,26 @@ Veja também [MIGRACAO.md](MIGRACAO.md).
 ## Validação automatizada
 
 O workflow [PHP lint](.github/workflows/php-lint.yml) verifica a sintaxe dos arquivos PHP versionados com PHP 8.4. Não executa o sistema, não acessa bancos e não faz deploy. A validação funcional e a compatibilidade com o ambiente de hospedagem são etapas separadas.
+
+
+<!-- BACURI-COPYRIGHT-BEGIN -->
+
+## Direitos autorais e licenciamento
+
+**Copyright (c) 2026 Bacuri Digital - Iuri Abreu Garcia.**
+
+Todos os direitos reservados sobre o codigo
+proprietario de titularidade de seus autores.
+
+O uso comercial do codigo proprietario depende
+de autorizacao expressa ou licenciamento.
+
+Consulte [Direitos autorais](COPYRIGHT.md).
+
+Licencas de terceiros e direitos anteriormente
+concedidos permanecem respeitados.
+
+**Contratacao e demonstracoes:**
+https://bacuridigital.com
+
+<!-- BACURI-COPYRIGHT-END -->
